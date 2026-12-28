@@ -7,8 +7,7 @@ I work where client needs meet shipped software: requirement gathering, solution
 - 9+ years across backend, mobile, and solution delivery
 - Technical Lead at Caliana Indonesia (PT Data Nusantara Adhikarya), 6+ years there
 - Lead a 12-person cross-functional team and deliver up to 4 parallel projects on time
-- Based in Bogor, Indonesia. Open to Jakarta or Tangerang Selatan, or remote
-- Available immediately (max 1 month notice) and willing to travel
+- Based in Bogor, Indonesia.
 
 ## What I work with
 
