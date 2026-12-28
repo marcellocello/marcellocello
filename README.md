@@ -21,7 +21,7 @@ I work where client needs meet shipped software: requirement gathering, solution
 
 **Leadership:** Team leadership, solution architecture, requirements gathering, risk management, UAT, client training, ISO 9001 and ISO/IEC 27001 audit preparation
 
-## Selected work
+## Projects
 
 - Built the backend for a virtual exchange platform integrating BigBlueButton for several Jakarta universities, serving approximately 30,000 concurrent users with attendance and scheduling tied into campus dashboards.
 - Contributed to the national Subsidi Tepat platform (Node.js, Fastify, Cloud SQL) and served on its launch task force, training client leadership.
