@@ -43,6 +43,7 @@ I work where client needs meet shipped software: requirement gathering, solution
 
 ## Connect
 
+- Website: https://marcelloryan.my.id/
 - LinkedIn: https://www.linkedin.com/in/marcelloryan/
 - Email: mrcello13@gmail.com
 - GitHub: https://github.com/marcellocello
